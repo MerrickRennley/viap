@@ -114,3 +114,29 @@ MIT License. See [LICENSE](LICENSE).
 ## Contributing
 
 Issues and pull requests are welcome. When reporting a migration or scan problem, include the application name, source and target drive types, and the visible error message. Do not include private paths or personal data.
+
+
+## IDE Setup
+
+### IntelliJ IDEA (Recommended)
+Install these plugins:
+- ✅ **Lombok** (required)
+- ✅ **Spring Boot** (bundled in Ultimate)
+- ✅ **Database Tools & SQL**
+- ✅ **Docker**
+- ✅ **GitToolBox** (optional, but nice)
+
+Run configuration → VM options:
+```
+-Dspring.profiles.active=dev
+-Xms512m -Xmx2048m
+```
+
+### VS Code
+Extensions:
+- ✅ Language Support for Java by Red Hat
+- ✅ Spring Boot Extension Pack
+- ✅ Lombok Annotations Support
+- ✅ Docker
+
+Debug launch configs included in `.vscode/`.
